@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music World</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+
+<h1>🎵 Music World 🎵</h1>
+
+<nav>
+<a href="#">Início</a>
+<a href="#">Gêneros</a>
+<a href="#">Artistas</a>
+<a href="#">História</a>
+</nav>
+
+</header>
+
+<section class="banner">
+
+<h2>O universo da música em um só lugar</h2>
+
+<p>
+Rock • Pop • Rap • Jazz • MPB • Eletrônica • Country • Clássica
+</p>
+
+<button id="botao">
+Explorar
+</button>
+
+</section>
+
+<section class="cards">
+
+<div class="card">
+<h3>🎸 Rock</h3>
+<p>Energia, guitarras e grandes bandas.</p>
+</div>
+
+<div class="card">
+<h3>🎤 Pop</h3>
+<p>Os maiores sucessos do mundo.</p>
+</div>
+
+<div class="card">
+<h3>🎧 Eletrônica</h3>
+<p>Batidas modernas e festivais.</p>
+</div>
+
+<div class="card">
+<h3>🎷 Jazz</h3>
+<p>Improvisação e elegância.</p>
+</div>
+
+<div class="card">
+<h3>🎵 Hip-Hop</h3>
+<p>Rimas, cultura e atitude.</p>
+</div>
+
+<div class="card">
+<h3>🎻 Clássica</h3>
+<p>Os maiores compositores da história.</p>
+</div>
+
+</section>
+
+<footer>
+
+<p id="relogio"></p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
+
+
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Verdana,sans-serif;
+}
+
+body{
+
+background:linear-gradient(180deg,#111,#1c1c3a,#101010);
+
+color:white;
+
+}
+
+header{
+
+background:#202040;
+
+padding:20px;
+
+text-align:center;
+
+box-shadow:0 0 15px cyan;
+
+}
+
+nav{
+
+margin-top:15px;
+
+}
+
+nav a{
+
+color:white;
+
+text-decoration:none;
+
+margin:15px;
+
+font-weight:bold;
+
+transition:.3s;
+
+}
+
+nav a:hover{
+
+color:cyan;
+
+}
+
+.banner{
+
+text-align:center;
+
+padding:80px 20px;
+
+}
+
+.banner h2{
+
+font-size:45px;
+
+margin-bottom:20px;
+
+}
+
+.banner p{
+
+font-size:22px;
+
+color:#ddd;
+
+}
+
+button{
+
+margin-top:35px;
+
+padding:15px 30px;
+
+border:none;
+
+background:cyan;
+
+font-size:18px;
+
+cursor:pointer;
+
+border-radius:8px;
+
+transition:.4s;
+
+}
+
+button:hover{
+
+transform:scale(1.08);
+
+background:#00ffff;
+
+box-shadow:0 0 20px cyan;
+
+}
+
+.cards{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+
+gap:20px;
+
+padding:40px;
+
+}
+
+.card{
+
+background:rgba(255,255,255,.08);
+
+padding:25px;
+
+border-radius:15px;
+
+backdrop-filter:blur(6px);
+
+transition:.4s;
+
+}
+
+.card:hover{
+
+transform:translateY(-8px);
+
+box-shadow:0 0 20px cyan;
+
+}
+
+footer{
+
+padding:20px;
+
+text-align:center;
+
+background:#202040;
+
+margin-top:30px;
+
+
+
+const relogio = document.getElementById("relogio");
+
+function atualizar(){
+
+const data = new Date();
+
+relogio.innerHTML =
+data.toLocaleDateString("pt-BR") +
+" | " +
+data.toLocaleTimeString("pt-BR");
+
+}
+
+setInterval(atualizar,1000);
+
+atualizar();
+
+document.getElementById("botao").onclick=function(){
+
+alert("Bem-vindo ao Music World!");
+
+}
+}
